@@ -1,0 +1,65 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.YashkumarNavadiya/consul-mcp",
+  "title": "consul-mcp",
+  "description": "Zero-dependency MCP server for HashiCorp Consul KV, services, and health checks.",
+  "repository": {
+    "url": "https://github.com/YashkumarNavadiya/consul-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "consul-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CONSUL_URL",
+          "description": "Base URL (default http://127.0.0.1:8500)",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CONSUL_HTTP_TOKEN",
+          "description": "Default API token for consul-mcp",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "CONSUL_VERIFY_SSL",
+          "description": "Verify TLS certificates (default true)",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CONSUL_OAUTH_CLIENT_ID",
+          "description": "OAuth 2.1 + PKCE client ID",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CONSUL_OAUTH_AUTH_URL",
+          "description": "OAuth 2.1 authorization URL",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CONSUL_OAUTH_TOKEN_URL",
+          "description": "OAuth 2.1 token URL",
+          "isRequired": false,
+          "isSecret": false
+        },
+        {
+          "name": "CONSUL_OAUTH_TOKEN",
+          "description": "Direct OAuth Bearer token",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

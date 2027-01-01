@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "consul-mcp"
+version = "0.1.0"
+description = "Zero-dependency MCP server for HashiCorp Consul KV, services, and health checks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Yashkumar Navadiya"}]
+keywords = ["consul", "hashicorp", "service-mesh", "devops", "mcp"]
+dependencies = []
+
+[project.scripts]
+consul-mcp = "consul_mcp.server:main"
+
+[project.urls]
+Homepage = "https://mcprush.com/yashkumarnavadiya/consul-mcp"
+Repository = "https://github.com/YashkumarNavadiya/consul-mcp"
+Issues = "https://github.com/YashkumarNavadiya/consul-mcp/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
