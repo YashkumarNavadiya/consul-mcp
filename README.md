@@ -1,5 +1,6 @@
 # consul-mcp
 
+[![Consul MCP server](https://mcprush.com/badge/yashkumarnavadiya-consul-mcp/card.svg)](https://mcprush.com/to/yashkumarnavadiya-consul-mcp?ref=badge)
 [![PyPI](https://img.shields.io/pypi/v/consul-mcp.svg)](https://pypi.org/project/consul-mcp/) [![CI](https://github.com/YashkumarNavadiya/consul-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/YashkumarNavadiya/consul-mcp/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![MCP Registry](https://img.shields.io/badge/MCP_Registry-Published-38bdf8.svg)](https://registry.modelcontextprotocol.io/)
 
 Zero-dependency MCP server for HashiCorp Consul KV, services, and health checks.
